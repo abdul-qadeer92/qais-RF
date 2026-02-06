@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Registration Form</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" aria-labelledby="form-title">
+    <h1 id="form-title">Student Registration</h1>
+    <br>
+
+
+    <form action="#" method="post" enctype="multipart/form-data" novalidate>
+
+
+
+      <fieldset>
+        <legend><h3>Personal Details</h3></legend>
+        <div class="grid">
+          <div class="field">
+            <label for="first" class="required">First name</label>
+            <input id="first" name="firstName" type="text" required maxlength="100" placeholder="e.g. Aisha" />
+          </div>
+
+          <div class="field">
+            <label for="last" class="required">Last name</label>
+            <input id="last" name="lastName" type="text" required maxlength="100" placeholder="e.g. Khan" />
+          </div>
+
+          <div class="field">
+            <label for="dob" class="required">Date of birth</label>
+            <input id="dob" name="dob" type="date" required />
+          </div>
+
+          <div class="field">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="">Prefer not to say</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="photo">Photo (optional)</label>
+            <input id="photo" name="photo" type="file" accept="image/png,image/jpeg" />
+            <span class="hint">JPG or PNG recommended — UI hint only (max size not enforced without JS/backend).</span>
+          </div>
+        </div>
+      </fieldset>
+
+
+
+
+      <fieldset>
+        <legend><h3>Contact Details</h3></legend>
+        <div class="grid">
+          <div class="field">
+            <label for="email" class="required">Email</label>
+            <input id="email" name="email" type="email" required placeholder="student@example.com" />
+          </div>
+
+          <div class="field">
+            <label for="phone" class="required">Phone</label>
+            <input id="phone" name="phone" type="number" required pattern="^\+?[0-9\s\-]{7,20}$" placeholder="+92 300 0000000" />
+            <span class="hint">Include country code if needed.</span>
+          </div>
+
+          <div class="field full">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3" maxlength="500" placeholder="Street, City, Country"></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+
+
+      <fieldset>
+        <legend><h3>Academic Details</h3></legend>
+        <div class="grid">
+          <div class="field">
+            <label for="enroll" class="required">Enrollment number</label>
+            <input id="enroll" name="enrollment" type="text" required maxlength="30" placeholder="ENR-2026-001" />
+          </div>
+
+          <div class="field">
+            <label for="course" class="required">Course</label>
+            <input id="course" name="course" type="text" required maxlength="100" placeholder="e.g. BSc Computer Science" />
+          </div>
+
+          <div class="field">
+            <label for="year">Year of study</label>
+            <select id="year" name="year">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit" class="btn-primary">Register</button>
+        <button type="reset" class="btn-secondary">Reset</button>
+      </div>
+
+      
+    </form>
+  </main>
+</body>
+</html>
